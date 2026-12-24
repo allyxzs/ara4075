@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
+  <title id="title">ARA 4075 Planner</title>
+  <desc id="desc">Brazilian Regional Traditions celebrations agent with a Crystal core</desc>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f766e"/><stop offset="1" stop-color="#134e4a"/></linearGradient></defs>
+  <rect width="1280" height="320" rx="28" fill="url(#g)"/>
+  <circle cx="1130" cy="70" r="120" fill="#f59e0b" opacity="0.28"/>
+  <circle cx="1180" cy="270" r="90" fill="#ffffff" opacity="0.14"/>
+  <text x="72" y="118" font-family="Arial, sans-serif" font-size="64" font-weight="700" fill="#ffffff">ARA 4075 · Planner</text>
+  <text x="74" y="176" font-family="Arial, sans-serif" font-size="30" fill="#ccfbf1">Brazilian Regional Traditions</text>
+  <text x="74" y="228" font-family="Arial, sans-serif" font-size="24" fill="#ffffff">Crystal core · local-first · EN / PT / ES</text>
+</svg>
