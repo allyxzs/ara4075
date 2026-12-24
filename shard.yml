@@ -1,0 +1,7 @@
+name: ara4075
+version: 1.0.0
+description: ARA 4075 Planner Brazilian Regional Traditions celebration agent (Crystal core, trilingual, local-first)
+authors:
+  - Allyson
+crystal: '>= 1.10.0'
+license: MIT
