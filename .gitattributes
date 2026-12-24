@@ -1,0 +1,16 @@
+*.cr linguist-language=Crystal
+index.html linguist-generated=true
+*.md text eol=lf
+*.yml text eol=lf
+*.mjs text eol=lf
+*.svg text eol=lf
+*.png binary
+*.gif binary
+
+
+
+
+
+
+
+
